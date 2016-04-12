@@ -1,0 +1,1 @@
+<h1 align="center">Wiki Contributor's Guide</h1>
