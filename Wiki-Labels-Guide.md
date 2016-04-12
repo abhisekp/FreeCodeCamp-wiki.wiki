@@ -1,0 +1,1 @@
+<h1 align="center">Wiki Labels Guide</h1>
