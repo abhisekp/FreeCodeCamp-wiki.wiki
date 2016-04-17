@@ -29,11 +29,12 @@ See also: :dolphin: [**Label Details**](#label-detailed-description-and-usage)
  This is used for new articles or any non-markdown formatting changes i.e. any actual content modifications of existing article(s).
 - **Label: `enhancement`**  
  This is a *PR only* label.  
- This is used for any `code` related modifications in any existing articles.
+ This is used for any `code` related modifications in any existing articles.  
+ **Do NOT** get confused between using `content update` or `enhancement`.
 - **Label: `WORK NEEDED:`**  
  This is a *PR only* label.  
  There are various **`WORK NEEDED`** labels i.e.
- - **`WORK NEEDED: Fix Images`**
+ - **`WORK NEEDED: Fix Images`** &mdash; Broken/Invalid images needs to be fixed
  - **`WORK NEEDED: Fix Typos`**
  - **`WORK NEEDED: Grammar Issues`**
  - **`WORK NEEDED: Implement Suggestions`** &mdash; Overall suggestions to improve article(s)
@@ -44,14 +45,14 @@ See also: :dolphin: [**Label Details**](#label-detailed-description-and-usage)
  Label as `blocked` when you want to let other maintainers know not to merge until further noticed. 
 - **Label: `bug`**  
  This is an *issue only* label.  
-- **Label: `QA`**
+- **Label: `QA`**  
  This is a *PR only* label.  
- This label is usually auto applied on a new PR or manually add it for new PRs.
- Adding this label denotes that others can check the PR for typos, suggestions, etc (*i.e. overall content review*).
+ This label is usually auto applied on a new PR or manually add it for new PRs.  
+ Adding this label denotes that others can check the PR for typos, suggestions, etc (*i.e. overall content review*).  
  It's auto removed on merge or can be manually removed if PR is closed or merged. Do not remove before that.
-- **Label: `in progress`**
- This is a *PR only* label.
- Use it when author is still working on the PR and submitting commits from time to time.
+- **Label: `in progress`**  
+ This is a *PR only* label.  
+ Use it when author is still working on the PR and submitting commits from time to time.  
  No need for `blocked` label if `in progress` label is added.
 
 <!--
@@ -61,10 +62,9 @@ If you don't want to merge because you are simply still working on it then the `
 
 
 > @theflametrooper then there are Language specific labels which are used on PRs or Issues which relate to any specific language.
-> @theflametrooper the `Bug` & `Help Wanted` labels are primarily used on Issues (not with PRs)
 
 > @theflametrooper `Duplicate` label is to mark any further issues or PRs which are duplicate of any previously filed PR/issue. 
-> @theflametrooper btw, NOTE that u use  `content-update` and `algorithm` carefully. DON'T get confused. Choose wisely :innocent: 
+
 > @theflametrooper if an issue is a Question, then label it as `question`
 > @theflametrooper u label an issue or PR as `invalid` if the issue/PR is not fit for the Wiki 
 > @theflametrooper any translation related PR/issue can be labelled as `Translation`
