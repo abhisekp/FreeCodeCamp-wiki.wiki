@@ -24,13 +24,13 @@ See also: :dolphin: [**Label Details**](#label-detailed-description-and-usage)
 - **Label: `help wanted`**  
  This is an *issue only* label.  
  Label an issue as **`help wanted`** if others need to work on the issue. This is usually used for new article addition help.
-- **Label: `content update`**
+- **Label: `content update`**  
  This is a *PR only* label.  
  This is used for new articles or any non-markdown formatting changes i.e. any actual content modifications of existing article(s).
 - **Label: `enhancement`**  
  This is a *PR only* label.  
  This is used for any `code` related modifications in any existing articles.  
- **Do NOT** get confused between using `content update` or `enhancement`.
+ **DO NOT** get confused between using `content update` or `enhancement`.
 - **Label: `WORK NEEDED:`**  
  This is a *PR only* label.  
  There are various **`WORK NEEDED`** labels i.e.
