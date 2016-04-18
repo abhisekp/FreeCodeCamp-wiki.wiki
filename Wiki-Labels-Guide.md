@@ -27,26 +27,26 @@ Labels | Description | Use in Issue | Use in PR
 
 ## Label &mdash; Detailed Description and Usage
 
-#### **Label: `QA`**  
+#### Label: `QA`
  This is a *PR only* label.  
  This label is usually auto applied on a new PR or manually add it for new PRs.  
  Adding this label denotes that others can check the PR for typos, suggestions, etc (*i.e. overall content review*).  
  It's auto removed on merge or can be manually removed if PR is closed or merged. Do not remove before that.
 
-#### **Label: `help wanted`**  
+#### Label: `help wanted`
  This is an *issue only* label.  
  Label an issue as **`help wanted`** if others need to work on the issue. This is usually used for new article addition help.
 
-#### **Label: `content update`**  
+#### Label: `content update`
  This is a *PR only* label.  
  This is used for new articles or any non-markdown formatting changes i.e. any actual content modifications of existing article(s).
 
-#### **Label: `enhancement`**  
+#### Label: `enhancement`
  This is a *PR only* label.  
  This is used for any `code` related modifications in any existing articles.  
  **DO NOT** get confused between using `content update` or `enhancement`.
 
-#### **Label: `WORK NEEDED:`**  
+#### Label: `WORK NEEDED:` 
  This is a *PR only* label.  
  There are various **`WORK NEEDED`** labels i.e.  
  - **`WORK NEEDED: Fix Images`** &mdash; Broken/Invalid images needs to be fixed
@@ -55,7 +55,7 @@ Labels | Description | Use in Issue | Use in PR
  - **`WORK NEEDED: Implement Suggestions`** &mdash; Overall suggestions to improve article(s)
  - **`WORK NEEDED: Squash Commits`** &mdash; Use it when multiple related or irrelevant commits needs to be squashed
 
-#### **Label: `LANG:`**  
+#### Label: `LANG:`
  There are various LANGUAGE labels related to different programming languages. Label *issues or pull requests* which relate to one or more of these languages.  
  These are the language specific labels &mdash;  
  - **`CSS`**
@@ -67,35 +67,35 @@ Labels | Description | Use in Issue | Use in PR
  - **`Python`**
  - **`Ruby`**
 
-#### **Label: `in progress`**  
+#### Label: `in progress` 
  This is a *PR only* label.  
  Use it when author is still working on the PR and submitting commits from time to time.  
  No need for `blocked` label if `in progress` label is added.
 
-#### **Label: `Translation`**  
+#### Label: `Translation`
  Assign this label to *issues or pull requests* which are related to translating any existing articles.
 
-#### **Label: `bug`**  
+#### Label: `bug`
  This is an *issue only* label.  
  Assign this label to issues related to bugs in [**Wiki**](https://github.com/FreeCodeCamp/FreeCodeCamp/wiki) or in [**FreeCodeCamp**](https://www.freecodecamp.com) or otherwise related.
 
-#### **Label: `blocked`**  
+#### Label: `blocked`
  This is a *PR only* label.  
  Use it when the PR would be bad if merged, e.g. information that should not be there. Use blocked when the guidelines are not followed and yet it seems like others were giving it "okay to merge" or if the person has not implemented the suggested changes.  
  Assign this label when you want to let other maintainers know not to merge until further noticed. 
 
-#### **Label: `question`**  
+#### Label: `question`
  This is an *issue only* label.  
  Assign this label to an issue if it is a question about [**Wiki**](https://github.com/FreeCodeCamp/FreeCodeCamp/wiki) or any general question related to [**FreeCodeCamp**](https://www.freecodecamp.com) or otherwise related.
 
-#### **Label: `invalid`**  
+#### Label: `invalid`
  Assign this label to any *issue or pull request* which is not a good fit for the Wiki. 
 
-#### **Label: `duplicate`**  
+#### Label: `duplicate`
  This label is used to mark any further *issues or pull requests* which are duplicates of any previously filed issues or pull requests.
 
 <!--
-#### **Label: `wontfix`**  
+#### Label: `wontfix` 
  This is an *issue only* label.  
  _This has no use in the wiki as **Everything is fixable** in Wiki and maybe removed._ 
 -->
