@@ -38,7 +38,7 @@ See also: :dolphin: [**Label Details**](#label--detailed-description-and-usage) 
  **DO NOT** get confused between using `content update` or `enhancement`.
 - **Label: `WORK NEEDED:`**  
  This is a *PR only* label.  
- There are various **`WORK NEEDED`** labels i.e.
+ There are various **`WORK NEEDED`** labels i.e.  
  - **`WORK NEEDED: Fix Images`** &mdash; Broken/Invalid images needs to be fixed
  - **`WORK NEEDED: Fix Typos`**
  - **`WORK NEEDED: Grammar Issues`**
