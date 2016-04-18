@@ -6,6 +6,7 @@ Labels help in categorizing [**issues**](https://github.com/FreeCodeCamp/wiki/is
 > *Click on individual labels to see detailed info*
 
 See also: :whale: [**Label Overview**](#label-overview) **|** :dolphin: [**Label Details**](#label--detailed-description-and-usage) **|** :family: [Wiki Maintainer Guide](wiki-maintainer-guide) **|** :cop: [Wiki Review Board](wiki-review-board)
+
 ## Label Overview
 
 Labels | Description | Use in Issue | Use in PR
