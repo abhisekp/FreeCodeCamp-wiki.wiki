@@ -5,7 +5,7 @@ Labels help in categorizing [**issues**](https://github.com/FreeCodeCamp/wiki/is
 [**![Label: in progress](https://img.shields.io/badge/Label-in_progress-3ac569.svg?style=flat-square&maxAge=2592000 "Label: in progress")**](#label-in-progress) [**![Label: Translation](https://img.shields.io/badge/Label-Translation-0052cc.svg?style=flat-square&maxAge=2592000 "Label: Translation")**](#label-translation) [**![Label: bug](https://img.shields.io/badge/Label-bug-fc2929.svg?style=flat-square&maxAge=2592000 "Label: bug")**](#label-bug) [**![Label: blocked](https://img.shields.io/badge/Label-blocked-000000.svg?style=flat-square&maxAge=2592000 "Label: blocked")**](#label-blocked) [**![Label: question](https://img.shields.io/badge/Label-question-cc317c.svg?style=flat-square&maxAge=2592000 "Label: question")**](#label-question) [**![Label: invalid](https://img.shields.io/badge/Label-invalid-E53A40.svg?style=flat-square&maxAge=2592000 "Label: invalid")**](#label-invalid) [**![Label: duplicate](https://img.shields.io/badge/Label-duplicate-D499B9.svg?style=flat-square&maxAge=2592000 "Label: duplicate")**](#label-duplicate)  
 > *Click on individual labels to see detailed info*
 
-See also: :whale: [**Label Overview**](#label-overview) **|** :dolphin: [**Label Details**](#label--detailed-description-and-usage) **|** :family: [Wiki Maintainer Guide](wiki-maintainer-guide) **|** :cop: [Wiki Review Board](wiki-review-board)
+See also: :whale: [**Label Overview**](#label-overview) **|** :dolphin: [**Label Details**](#label--detailed-description-and-usage) **|** :family: [Wiki Maintainer Guide](Wiki-Maintainer-Guide) **|** :cop: [Wiki Review Board](Wiki-Review-Board)
 
 ## Label Overview
 
